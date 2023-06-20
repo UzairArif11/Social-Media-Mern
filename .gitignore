@@ -3,3 +3,5 @@
 
 \Frontend\node_modules
 \Frontend\.env
+config.bat
+node_modules
